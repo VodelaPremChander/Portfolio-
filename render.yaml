@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: prem-chander-portfolio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
